@@ -1,0 +1,7 @@
+/.env
+/.venv
+/game
+/modify.md
+/pyproject.toml
+/snake
+/__pycache__
