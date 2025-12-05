@@ -15,7 +15,7 @@ xxx is the API Key you configured on OpenRouter. If you do not use OpenRouter, s
 After confirming that uv is installed successfully, navigate to the directory where this file is located, then execute the following command to launch it:
 
 ```bash
-uv run agent.py snake
+uv run agent.py <directory>
 ```
 
 
